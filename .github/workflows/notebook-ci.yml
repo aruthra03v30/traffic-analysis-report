@@ -1,0 +1,26 @@
+name: Traffic Notebook CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  execute-notebook:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip install nbconvert ipykernel
+      - name: Execute notebook with bundled sample data
+        run: jupyter nbconvert --to notebook --execute WEBSITE_TRAFFIC_ANALYSIS_REPORT.ipynb --output /tmp/traffic-executed.ipynb
