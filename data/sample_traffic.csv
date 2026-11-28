@@ -1,0 +1,13 @@
+event,country,city,artist,album,track,linkid
+pageview,India,Chennai,Arijit Singh,Melody,Kesariya,L001
+click,India,Chennai,Arijit Singh,Melody,Kesariya,L001
+preview,India,Chennai,Arijit Singh,Melody,Kesariya,L001
+pageview,India,Bengaluru,Anirudh,Rockstar,Arabic Kuthu,L002
+click,India,Bengaluru,Anirudh,Rockstar,Arabic Kuthu,L002
+pageview,United States,New York,Taylor Swift,Midnights,Anti-Hero,L003
+preview,United States,New York,Taylor Swift,Midnights,Anti-Hero,L003
+pageview,United Kingdom,London,Ed Sheeran,Divide,Shape of You,L004
+click,United Kingdom,London,Ed Sheeran,Divide,Shape of You,L004
+pageview,India,Mumbai,Anirudh,Rockstar,Vaathi Coming,L005
+preview,India,Mumbai,Anirudh,Rockstar,Vaathi Coming,L005
+pageview,Canada,Toronto,The Weeknd,After Hours,Blinding Lights,L006
