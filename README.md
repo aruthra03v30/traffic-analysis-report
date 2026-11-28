@@ -66,3 +66,32 @@ The project explores:
 
 ---
 This project demonstrates a practical workflow for exploring web engagement data and communicating data-driven observations.
+
+
+## Run the notebook
+
+### 1. Install Python dependencies
+
+```bash
+git clone https://github.com/aruthra03v30/traffic-analysis-report.git
+cd traffic-analysis-report
+python -m venv .venv
+```
+
+Activate the environment (Windows: `.venv\\Scripts\\activate`; macOS/Linux: `source .venv/bin/activate`) and install packages:
+
+```bash
+python -m pip install -r requirements.txt
+python -m pip install jupyter
+jupyter notebook
+```
+
+Open `WEBSITE_TRAFFIC_ANALYSIS_REPORT.ipynb` and run all cells from top to bottom.
+
+### 2. Provide the dataset
+
+The original notebook expects an archive named `archive (2).zip` containing `traffic.csv`. This dataset archive is not included in the repository. Place it beside the notebook when running locally, or upload it when prompted in Google Colab. Do not commit private or restricted datasets.
+
+### 3. Verify the analysis
+
+The notebook displays event counts, click-through rate, country/city breakdowns, artist/album/track popularity and charts. Results depend on the dataset supplied by the user. Install the dependencies first and run the notebook from a fresh kernel to verify the full workflow.
