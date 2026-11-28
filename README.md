@@ -95,3 +95,7 @@ The original notebook expects an archive named `archive (2).zip` containing `tra
 ### 3. Verify the analysis
 
 The notebook displays event counts, click-through rate, country/city breakdowns, artist/album/track popularity and charts. Results depend on the dataset supplied by the user. Install the dependencies first and run the notebook from a fresh kernel to verify the full workflow.
+
+### Run the notebook from a fresh clone
+
+The notebook now runs with the included **synthetic** sample CSV, so you can test the analysis without the original dataset archive. To reproduce the original report, provide the original ZIP containing `traffic.csv`. Do not present sample-data metrics as findings from the original dataset.
