@@ -1,3 +1,5 @@
+[![Traffic Notebook CI](https://github.com/aruthra03v30/traffic-analysis-report/actions/workflows/notebook-ci.yml/badge.svg)](https://github.com/aruthra03v30/traffic-analysis-report/actions/workflows/notebook-ci.yml)
+
 # Website Traffic Analysis 📈
 
 A data analysis project exploring website interactions to understand user behavior, content performance, and engagement patterns. The project was completed for Alfido Tech using a Kaggle website traffic dataset.
