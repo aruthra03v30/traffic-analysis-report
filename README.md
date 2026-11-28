@@ -101,3 +101,20 @@ The notebook displays event counts, click-through rate, country/city breakdowns,
 ### Run the notebook from a fresh clone
 
 The notebook now runs with the included **synthetic** sample CSV, so you can test the analysis without the original dataset archive. To reproduce the original report, provide the original ZIP containing `traffic.csv`. Do not present sample-data metrics as findings from the original dataset.
+
+
+## 📸 Visualization Gallery
+
+These charts are included with the project notebook and show the key views used to explore the supplied traffic dataset:
+
+![Event distribution](event%20distribution.png)
+
+![User interaction funnel](user%20funnel.png)
+
+![Top countries](top%20countries.png)
+
+![Top cities](top%20cities.png)
+
+![Top artists and tracks](top%20artists.png)
+
+![Top tracks](top%20tracks.png)
